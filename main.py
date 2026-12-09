@@ -3,6 +3,8 @@
 
 One line, one upgrade: a cracked egg swirled into the simmering broth.
 """
+
+# One egg, zero extra fuss — the cheapest shortcut from a packet to a proper ramen bowl.
 import os
 
 ENTRY = (
